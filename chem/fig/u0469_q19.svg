@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="212.2" height="166.1" viewBox="0 0 157.17 123.04">
+<defs>
+<path id="fbdf35font_1_1" d="M.6519928 .69433596H.57398989L.44099427 .3521576C.4249878 .31114198 .34999085 .11804199 .34098817 .072021488H.33999635C.33198548 .11204529 .2889862 .22209168 .27999879 .24610901L.10699463 .69433596H.01399231L.2869873 0H.3789978L.6519928 .69433596Z"/>
+</defs>
+<path transform="matrix(1,0,0,-1,-288.89,-149.99)" stroke-width=".79701" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M291.28-195.24C295.25-198.42 296.04-202.39 296.04-209.53V-263.50C296.04-268.26 298.42-270.65 303.19-270.65H430.18C434.94-270.65 437.32-268.26 437.32-263.50V-209.53C437.32-202.39 438.91-198.42 443.67-195.24"/>
+<path transform="matrix(1,0,0,-1,-288.89,-149.99)" stroke-width=".79701" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M296.04-215.88 305.57-217.47M328.58-217.47H403.19M426.21-217.47 437.32-215.88"/>
+<path transform="matrix(1,0,0,-1,-288.89,-149.99)" stroke-width=".79701" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M305.57-187.31V-259.53H328.58V-187.31ZM328.58-259.53"/>
+<path transform="matrix(1,0,0,-1,-288.89,-149.99)" stroke-width=".79701" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M403.19-187.31V-259.53H426.21V-187.31ZM426.21-259.53"/>
+<path transform="matrix(1,0,0,-1,-288.89,-149.99)" stroke-width=".79701" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M317.47-187.31V-169.85H350.81M385.73-169.85H415.89V-187.31"/>
+<path transform="matrix(1,0,0,-1,-288.89,-149.99)" stroke-width=".79701" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M385.73-169.85C385.73-179.49 377.91-187.31 368.27-187.31 358.63-187.31 350.81-179.49 350.81-169.85 350.81-160.20 358.63-152.38 368.27-152.38 377.91-152.38 385.73-160.20 385.73-169.85ZM368.27-169.85"/>
+<use xlink:href="#fbdf35font_1_1" transform="matrix(11.95,0,0,-11.95,75.39,24.00)"/>
+</svg>

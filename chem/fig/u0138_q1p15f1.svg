@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="286.2" height="265.2" viewBox="0 0 211.98 196.47">
+<defs>
+<clipPath id="feded4clip_1">
+<path transform="matrix(1,0,0,-1,1.99,194.47)" d="M0 0V192.49H208.00V0ZM208.00 192.49"/>
+</clipPath>
+<clipPath id="feded4clip_2">
+<path transform="matrix(1,0,0,-1,1.99,194.47)" d="M9 183.49V9.01H199.00V183.49ZM199.00 9.01"/>
+</clipPath>
+<clipPath id="feded4clip_3">
+<path transform="matrix(1,0,0,-1,1.99,194.47)" d="M9 183.49V9.01H199.00V183.49ZM199.00 9.01"/>
+</clipPath>
+</defs>
+<g clip-path="url(#feded4clip_1)">
+<g clip-path="url(#feded4clip_2)">
+<path transform="matrix(1,0,0,-1,1.99,194.47)" d="M12.05 183.49 15.1 175.87 12.3 177.53V175.87H11.80V177.53L9 175.87 12.05 183.49"/>
+</g>
+<path transform="matrix(1,0,0,-1,1.99,194.47)" d="M11.80 175.87V15.78H12.3V175.87ZM12.3 15.78"/>
+<path transform="matrix(1,0,0,-1,1.99,194.47)" d="M15.78 12.3V11.80H191.67V12.3ZM191.67 11.80"/>
+<g clip-path="url(#feded4clip_3)">
+<path transform="matrix(1,0,0,-1,1.99,194.47)" d="M199.00 12.05 191.67 15.1 193.27 12.3H191.67V11.80H193.27L191.67 9 199.00 12.05"/>
+</g>
+<path transform="matrix(1,0,0,-1,1.99,194.47)" d="M15.78 11.80H12.89C12.29 11.80 11.80 12.29 11.80 12.89V15.78H12.3V12.89C12.3 12.56 12.56 12.3 12.89 12.3H15.78V11.80"/>
+</g>
+</svg>
