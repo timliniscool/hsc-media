@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="242.5" height="166.0" viewBox="0 0 179.66 122.97">
+<defs>
+<clipPath id="f2f436clip_1">
+<path transform="matrix(1,0,0,-1,1.99,120.97)" d="M0 0V118.99H175.68V0ZM175.68 118.99"/>
+</clipPath>
+</defs>
+<g clip-path="url(#f2f436clip_1)">
+<path transform="matrix(1,0,0,-1,1.99,120.97)" d="M17.86 10.78V14.32H32.04V10.78H17.86M32.04 10.78V17.86H46.21V10.78H32.04M46.21 10.78V24.95H60.38V10.78H46.21M60.38 10.78V32.04H74.55V10.78H60.38M74.55 10.78V46.21H88.73V10.78H74.55M88.73 10.78V102.90H102.90V10.78H88.73M102.90 10.78V88.73H117.08V10.78H102.90M117.08 10.78V32.04H131.25V10.78H117.08M131.25 10.78V24.95H145.42V10.78H131.25M145.42 10.78V17.86H159.60V10.78H145.42" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M17.86 10.78H32.04V14.32H17.86ZM32.04 10.78H46.21V17.86H32.04ZM46.21 10.78H60.38V24.95H46.21ZM60.38 10.78H74.55V32.04H60.38ZM74.55 10.78H88.73V46.21H74.55ZM88.73 10.78H102.90V102.90H88.73ZM102.90 10.78H117.08V88.73H102.90ZM117.08 10.78H131.25V32.04H117.08ZM131.25 10.78H145.42V24.95H131.25ZM145.42 10.78H159.60V17.86H145.42Z"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" d="M161.71 9 166.68 10.78 161.71 12.55 163.70 10.78"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M10.78 10.78H163.70M10.78 10.78V10.78M10.78 10.78V10.78"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" d="M12.55 105.02 10.78 109.99 9 105.02 10.78 107.01"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M10.78 10.78V107.01"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" d="M161.71 9 166.68 10.78 161.71 12.55 163.70 10.78"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M10.78 10.78H163.70"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" d="M12.55 105.02 10.78 109.99 9 105.02 10.78 107.01"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M10.78 10.78V107.01M10.78 10.78V10.78M10.78 10.78V10.78"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" d="M12.55 105.02 10.78 109.99 9 105.02 10.78 107.01"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M10.78 10.78V107.01"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" d="M161.71 9 166.68 10.78 161.71 12.55 163.70 10.78"/>
+<path transform="matrix(1,0,0,-1,1.99,120.97)" stroke-width=".4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M10.78 10.78H163.70"/>
+</g>
+</svg>

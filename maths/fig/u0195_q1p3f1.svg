@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="201.9" height="203.4" viewBox="0 0 149.54 150.67">
+<defs>
+<clipPath id="f8c610clip_1">
+<path transform="matrix(1,0,0,-1,1.99,148.67)" d="M0 0V146.69H145.56V0ZM145.56 146.69"/>
+</clipPath>
+</defs>
+<g clip-path="url(#f8c610clip_1)">
+<path transform="matrix(1,0,0,-1,1.99,148.67)" d="M53.02 52.45 9 56.61 46.86 67.59 90.11 63.26 53.02 52.45" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" stroke-width=".46" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M53.02 52.45 90.11 63.26 46.86 67.59 9 56.61Z"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" d="M53.02 80.55 9 84.63 46.86 95.61 90.18 91.63 53.02 80.55" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" stroke-width=".46" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M53.02 80.56 90.18 91.63 46.86 95.62 9 84.63Z"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" d="M90.11 19.02 52.49 9V127.68L90.11 137.69V19.02" fill="#a7a9ab"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" stroke-width=".46" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M90.11 19.01V137.69L52.49 127.68V9ZM90.11 63.43 129.92 59.10M90.11 91.45 129.92 87.20M90.11 63.43 52.25 52.45M90.11 91.45 52.25 80.47"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" d="M96.51 48.37 52.49 52.53 90.35 63.51 136.56 59.18 96.51 48.37" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" stroke-width=".46" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M96.51 48.37 136.56 59.18 90.35 63.51 52.49 52.53Z"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" d="M96.28 76.39 52.49 80.54 90.11 91.45 136.32 87.20 96.28 76.39" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,1.99,148.67)" stroke-width=".46" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M96.28 76.39 136.32 87.20 90.11 91.45 52.49 80.54Z"/>
+</g>
+</svg>

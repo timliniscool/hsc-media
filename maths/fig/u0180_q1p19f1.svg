@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="259.3" height="144.5" viewBox="0 0 192.06 107.02">
+<defs>
+<clipPath id="ffd8bdclip_1">
+<path transform="matrix(1,0,0,-1,1.99,105.02)" d="M0 0V103.04H188.08V0ZM188.08 103.04"/>
+</clipPath>
+</defs>
+<g clip-path="url(#ffd8bdclip_1)">
+<path transform="matrix(1,0,0,-1,1.99,105.02)" stroke-width=".8" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M9 9V94.04H179.08V9H9M65.69 9V94.04M122.39 9V94.04"/>
+</g>
+</svg>
